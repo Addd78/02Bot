@@ -1,0 +1,9 @@
+.env
+_ancien/
+__pycache__/
+*.pyc
+.cache/
+.local/
+
+*.json
+!emojis.json
